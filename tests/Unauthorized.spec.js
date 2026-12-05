@@ -9,5 +9,5 @@ test('unauthorized access to inventory is refused', async ({ page }) => {
   await expect(page).toHaveURL('https://www.saucedemo.com/');
   await expect(loginPage.loginButton).toBeVisible();
 
-  await page.pause();
+  // await page.pause();
 });

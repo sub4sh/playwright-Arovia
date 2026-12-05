@@ -17,5 +17,5 @@ test('locked_out_user login', async ({ page }) => {
   // user stays on the login page
   await expect(page).toHaveURL('https://www.saucedemo.com/');
   await expect(loginPage.loginButton).toBeVisible();
-  await page.pause();
+  // await page.pause();
 });
